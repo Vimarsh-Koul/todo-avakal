@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output
+backend/public/
+
+# environment — copy .env.example and fill in values
+.env
+
+# logs
+*.log
+/tmp/
+
+# macOS
+.DS_Store
