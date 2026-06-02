@@ -2,7 +2,7 @@
 
 - **Name:** todo-avakal
 - **Type:** web-service
-- **Repository:** github.com/vimarshkoul/todo-app
+- **Repository:** github.com/Vimarsh-Koul/todo-avakal
 - **Build:** Dockerfile, Dockerfile
 - **Runtime port:** 4000
 
@@ -51,7 +51,7 @@
 
 ## Health
 
-<!-- liveness: a dedicated GET /health returning 200 would be lighter; add one to server.js when ready -->
+<!-- liveness: a dedicated GET /health returning 200 (no DB/Redis hit) would be lighter; add one to server.js when ready -->
 - **Liveness:** GET / on port 4000
 - **Readiness:** GET /api/todos on port 4000
 
